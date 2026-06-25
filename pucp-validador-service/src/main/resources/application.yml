@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: pucp-validador-service
+
+server:
+  port: 8001
+
+eureka:
+  instance:
+    instance-id: ${spring.cloud.client.hostname}:${spring.application.name}:${random.int}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info

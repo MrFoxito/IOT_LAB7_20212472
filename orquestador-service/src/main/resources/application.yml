@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: orquestador-service
+
+server:
+  port: 8080
+
+eureka:
+  instance:
+    instance-id: ${spring.cloud.client.hostname}:${spring.application.name}:${random.int}
